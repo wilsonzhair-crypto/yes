@@ -1,0 +1,6 @@
+{
+  "name": "PrimePort",
+  "description": "Online hardware storefront for computer input and output devices with direct product pages, specs, and checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
